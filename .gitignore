@@ -1,0 +1,29 @@
+# veri ve çıktılar (çok büyük, lisanslı)
+/data/
+/results/
+dump/
+_tmp_av2/
+_av2_cmds.txt
+*.npz
+*.zip
+*.tar
+*.tar.gz
+
+# model ağırlıkları
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# editör / sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

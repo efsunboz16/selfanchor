@@ -1,0 +1,67 @@
+{
+ "kaynak": "KITTI training, seed 0, 500 kare; stage1_eval dökümü",
+ "kutular_m": [
+  0,
+  15,
+  30,
+  50,
+  80,
+  400
+ ],
+ "sigma_goreli": {
+  "A": [
+   0.1171,
+   0.1866,
+   0.1977,
+   0.2324,
+   0.2324
+  ],
+  "B": [
+   0.1755,
+   0.2281,
+   0.3818,
+   0.5666,
+   0.5666
+  ],
+  "C": [
+   0.1053,
+   0.1361,
+   0.1186,
+   0.1797,
+   0.1797
+  ]
+ },
+ "adet": {
+  "A": [
+   535,
+   751,
+   732,
+   454,
+   155
+  ],
+  "B": [
+   182,
+   167,
+   112,
+   56,
+   27
+  ],
+  "C": [
+   114,
+   205,
+   275,
+   215,
+   53
+  ]
+ },
+ "ts_onsel": [
+  0.3172,
+  0.3171
+ ],
+ "piksel_alt_sinir": {
+  "A_ufuk_alti_px": 15,
+  "C_genislik_px": 16,
+  "B_genislik_px": 32
+ },
+ "not_": "Sigma: LiDAR referanslı log(Z/LiDAR) hatasının MAD tabanlı std. 80 m+ kutusu 50-80 m değerinden taşındı. Piksel alt sınırları KITTI (f=721, h=1.65) için ~80 m karşılığıdır; çözünürlükten bağımsız kural olarak uygulanır."
+}

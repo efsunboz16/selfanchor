@@ -1,0 +1,74 @@
+{
+ "kaynak": "AV2 Sensor train, 500 kare (seed 0), araç genişliği 2.0 m; stage1_eval --dump-all dökümü",
+ "kutular_m": [
+  0,
+  15,
+  30,
+  50,
+  80,
+  120,
+  250
+ ],
+ "sigma_goreli": {
+  "A": [
+   0.128,
+   0.1418,
+   0.17,
+   0.2112,
+   0.2821,
+   0.4265
+  ],
+  "B": [
+   0.0996,
+   0.1569,
+   0.2192,
+   0.3866,
+   0.6032,
+   0.3
+  ],
+  "C": [
+   0.197,
+   0.1413,
+   0.1396,
+   0.1538,
+   0.2084,
+   0.2371
+  ]
+ },
+ "adet": {
+  "A": [
+   291,
+   765,
+   802,
+   754,
+   364,
+   171
+  ],
+  "B": [
+   18,
+   70,
+   74,
+   41,
+   24,
+   5
+  ],
+  "C": [
+   121,
+   274,
+   269,
+   323,
+   263,
+   183
+  ]
+ },
+ "ts_onsel": [
+  0.0865,
+  0.1433
+ ],
+ "piksel_alt_sinir": {
+  "A_ufuk_alti_px": 15,
+  "C_genislik_px": 16,
+  "B_genislik_px": 32
+ },
+ "not_": "Sigma: LiDAR referanslı log(Z/LiDAR) MAD std; t/s önseli yol bölgesi LiDAR uyumlarından. 15 çapadan az kutularda σ=0.3. Bu 500 karede değerlendirme yaparken --exclude ile dışarıda bırak."
+}

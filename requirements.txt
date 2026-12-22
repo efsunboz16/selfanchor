@@ -1,0 +1,14 @@
+# PyTorch'u önce CUDA 12.8 derlemesiyle kur (RTX 50 serisi):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+transformers
+ultralytics
+opencv-python
+numpy
+pandas
+pyarrow
+pillow
+requests
+tqdm
+# veri indirme (isteğe bağlı)
+s5cmd
+huggingface_hub
